@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./.github/banner.svg?v=2" alt="Hoshi-Day.IO banner" width="100%" />
+<img src="./.github/banner-yellow.svg" alt="Hoshi-Day.IO banner" width="100%" />
 
 # Hoshi-Day.IO
 
