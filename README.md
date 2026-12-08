@@ -40,18 +40,11 @@ Seluruh data disimpan di sisi klien (URL dan `localStorage`), sehingga aplikasi 
 
 ## Preview
 
-<table align="center">
-  <tr>
-    <td><img src="public/screenshot/Screenshot%202026-02-15%20023604.png" alt="Mission Briefing" width="300" /></td>
-    <td><img src="public/screenshot/Screenshot%202026-02-15%20023613.png" alt="Target Details" width="300" /></td>
-    <td><img src="public/screenshot/Screenshot%202026-02-15%20023636.png" alt="Countdown" width="300" /></td>
-  </tr>
-  <tr align="center">
-    <td>Mission Briefing</td>
-    <td>Target Details</td>
-    <td>Countdown</td>
-  </tr>
-</table>
+<div align="center">
+
+<img src="./.github/preview.svg" alt="Preview: Mission Briefing, Target Details, Countdown" width="100%" />
+
+</div>
 
 ## Fitur
 
