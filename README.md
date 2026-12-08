@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./.github/banner.svg" alt="Hoshi-Day.IO banner" width="100%" />
+
 # Hoshi-Day.IO
 
 **Countdown ulang tahun karakter fiksi favorit kamu, dengan gaya UI ala Phantom Thieves.**
