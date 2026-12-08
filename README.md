@@ -181,6 +181,6 @@ Isi folder `build/` dapat di-deploy ke static hosting mana pun (GitHub Pages, Ve
 
 ## Lisensi
 
-Didistribusikan di bawah [MIT License](LICENSE). © 2026 Raditt10, Kanjirouu.
+Didistribusikan di bawah [MIT License](LICENSE). © 2026 Raditt10.
 
 Seluruh karakter dan aset terkait adalah milik pemegang hak cipta masing-masing dan digunakan untuk tujuan fan-made non-komersial.
