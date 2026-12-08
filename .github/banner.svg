@@ -5,19 +5,19 @@
     </pattern>
     <path id="s" d="M0 -20 L5.9 -8.1 L19 -6.2 L9.5 3.1 L11.8 16.2 L0 10 L-11.8 16.2 L-9.5 3.1 L-19 -6.2 L-5.9 -8.1Z"/>
   </defs>
-  <rect width="1200" height="360" rx="24" fill="#0d0d0d"/>
+  <rect width="1200" height="360" rx="24" fill="#111111"/>
   <rect width="1200" height="360" rx="24" fill="url(#dots)"/>
-  <polygon points="0,110 1200,40 1200,250 0,320" fill="#e60012"/>
-  <polygon points="0,128 1200,58 1200,64 0,134" fill="#fff" opacity=".9"/>
-  <g fill="#fff">
+  <polygon points="0,110 1200,40 1200,250 0,320" fill="#facc15"/>
+  <polygon points="0,128 1200,58 1200,64 0,134" fill="#111111"/>
+  <g fill="#facc15">
     <use href="#s" transform="translate(110 70) scale(1.4) rotate(-12)" opacity=".9"/>
     <use href="#s" transform="translate(1090 300) scale(1.8) rotate(10)" opacity=".9"/>
     <use href="#s" transform="translate(1000 80) scale(0.8)" opacity=".5"/>
     <use href="#s" transform="translate(190 315) scale(0.7) rotate(20)" opacity=".5"/>
   </g>
   <g transform="rotate(-3.3 600 190)">
-    <text x="606" y="201" text-anchor="middle" font-family="Impact, 'Arial Black', Helvetica, sans-serif" font-size="104" font-style="italic" fill="#000" textLength="720" lengthAdjust="spacingAndGlyphs">HOSHI-DAY.IO</text>
-    <text x="600" y="195" text-anchor="middle" font-family="Impact, 'Arial Black', Helvetica, sans-serif" font-size="104" font-style="italic" fill="#fff" textLength="720" lengthAdjust="spacingAndGlyphs">HOSHI-DAY.IO</text>
+    <text x="606" y="201" text-anchor="middle" font-family="Impact, 'Arial Black', Helvetica, sans-serif" font-size="104" font-style="italic" fill="#fff" textLength="720" lengthAdjust="spacingAndGlyphs">HOSHI-DAY.IO</text>
+    <text x="600" y="195" text-anchor="middle" font-family="Impact, 'Arial Black', Helvetica, sans-serif" font-size="104" font-style="italic" fill="#111111" textLength="720" lengthAdjust="spacingAndGlyphs">HOSHI-DAY.IO</text>
     <rect x="340" y="222" width="520" height="40" fill="#000"/>
     <text x="600" y="249" text-anchor="middle" font-family="'Arial Black', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#fff" textLength="500" lengthAdjust="spacingAndGlyphs">CHARACTER BIRTHDAY COUNTDOWN</text>
   </g>
