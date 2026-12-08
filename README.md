@@ -38,8 +38,6 @@
 
 Seluruh data disimpan di sisi klien (URL dan `localStorage`), sehingga aplikasi tidak memerlukan backend.
 
-## Preview
-
 <div align="center">
 
 <img src="./.github/preview.svg" alt="Preview: Mission Briefing, Target Details, Countdown" width="100%" />
